@@ -313,9 +313,17 @@ title = "Rodrigo Almeida"
 {{< badge "badge-python" "fab fa-python" >}} Python{{< /badge >}}
 
 
-## Conferences and Workshops
+## Conferences, Workshops & Community
 
 <div class="timeline">
+<div class="timeline-item">
+    <h5><i class="fas fa-book-open" style="color: var(--accent-purple);"></i> <a href="https://link.springer.com/collections/ghjgehejff" target="_blank">Theoretical and Applied Climatology</a> (Springer) | 2026 ─ Present</h5>
+    <h6><i class="fas fa-user-edit" style="color: var(--accent-cyan);"></i> Guest Editor, Topical Collection</h6>
+    <p><em>Machine Learning for Weather and Climate: Methods, Uncertainty and Extremes</em></p>
+    <p>Co-edited with Noelia Otero (Fraunhofer HHI) and Miguel-Ángel Fernández-Torres (Universidad Carlos III de Madrid). Covers novel ML techniques, forecasting, uncertainty estimation, explainable AI, climate extremes, observational datasets and hybrid modelling.</p>
+    <p><i class="fas fa-calendar-alt" style="color: var(--accent-yellow);"></i> Open for submissions until 31 May 2027</p>
+</div>
+
 <div class="timeline-item">
     <h5><i class="fas fa-chalkboard-teacher" style="color: var(--accent-purple);"></i> <a href="https://meetingorganizer.copernicus.org/EMS2026/session/58792" target="_blank">EMS Annual Meeting 2026</a> | 10 Sep 2026</h5>
     <h6><i class="fas fa-users" style="color: var(--accent-cyan);"></i> Session convener</h6>
