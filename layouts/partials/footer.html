@@ -56,7 +56,8 @@ Press any key or click to close.</pre>
                     <polygon points="0,0 1.5,0 11.5,10 1.5,20 0,20" fill="#F5A9B8"/>
                     <polygon points="-0.5,0 9.5,10 -0.5,20" fill="#FFFFFF"/>
                 </svg>
-                | <a href="/impressum">Impressum</a>
+                | <a href="/impressum/">Impressum &amp; Datenschutz</a>
+                | <a href="#" data-consent-open>Cookies</a>
             </p>
         </div>
     </div>
@@ -152,3 +153,5 @@ Press any key or click to close.</pre>
         });
     })();
 </script>
+
+{{ partial "consent.html" . }}

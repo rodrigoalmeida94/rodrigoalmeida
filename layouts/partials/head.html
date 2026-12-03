@@ -22,7 +22,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
 
     <!-- Dynamic Metadata -->
     {{- $title := .Title -}}
@@ -103,10 +102,6 @@
     {{ printf `
     <link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}
-
-    {{- if not hugo.IsServer -}}
-    {{- /* partial "googleanalytics.html" . */ -}}
-    {{- end -}}
 
     {{ if .Params.noindex -}}
     <meta name="robots" content="noindex">

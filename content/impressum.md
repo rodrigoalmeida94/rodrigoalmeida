@@ -1,39 +1,55 @@
 +++
-title = "Impressum"
+title = "Impressum & Datenschutz"
 date = 2026-01-01T09:28:00Z
 draft = false
 +++
 
 # Impressum
 
-## Angaben gemäß § 5 TMG
+### Angaben gemäß § 5 DDG
 
-Fraunhofer HHI
-C/O Rodrigo Almeida, AML group
-Einsteinufer 37
-10587 Berlin
+Rodrigo Almeida\
+c/o Fraunhofer HHI, AML group\
+Einsteinufer 37\
+10587 Berlin\
 Deutschland
 
-## Kontakt
+### Kontakt
 
 E-Mail: <a href="#" class="email-link-obfuscated" data-user="rodrigo.almeida94" data-domain="outlook.pt">rodrigo.almeida94[at]outlook.pt</a>
 
-## Haftungsausschluss (Disclaimer)
+# Datenschutzerklärung {#datenschutz}
 
-### Haftung für Inhalte
+### Verantwortlicher
 
-Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+Verantwortlich für die Datenverarbeitung auf dieser Website ist Rodrigo Almeida (Kontaktdaten siehe oben).
 
-Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+### Hosting
 
-### Haftung für Links
+Diese Website wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs, die aufgerufene Seite sowie Browser- und Geräteinformationen, um die Website auszuliefern und deren Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Website). Eine Übermittlung in die USA ist möglich; GitHub ist unter dem EU-US Data Privacy Framework zertifiziert.
 
-Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar.
+### Externe Ressourcen
 
-Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+Für Schriftarten und Gestaltung lädt diese Website Dateien von Drittanbietern: Google Fonts (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) sowie Bootstrap, Font Awesome und Academicons über cdnjs (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). Dabei wird Ihre IP-Adresse an die jeweiligen Server übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer einheitlichen und schnellen Darstellung). Eine Übermittlung in die USA ist möglich; beide Anbieter sind unter dem EU-US Data Privacy Framework zertifiziert.
 
-### Urheberrecht
+### Google Analytics
 
-Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.
+Mit Ihrer Einwilligung nutzt diese Website Google Analytics 4, einen Webanalysedienst der Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland). Google Analytics wird erst geladen, nachdem Sie im Cookie-Banner zugestimmt haben.
 
-Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+Dabei werden Cookies (`_ga`, `_ga_*`, Speicherdauer bis zu 2 Jahre) gesetzt und Informationen über Ihre Nutzung verarbeitet, z. B. aufgerufene Seiten, Verweildauer, Herkunftsseite, Browser, Gerätetyp und ungefährer Standort. Google Analytics 4 speichert keine vollständigen IP-Adressen. Die Auswertungen dienen ausschließlich dazu, zu verstehen, welche Inhalte gelesen werden. Die Analysedaten werden nach 2 Monaten gelöscht.
+
+Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Eine Übermittlung in die USA ist möglich; Google ist unter dem EU-US Data Privacy Framework zertifiziert.
+
+Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen: <a href="#" data-consent-open>Cookie-Einstellungen öffnen</a> (auch unten auf jeder Seite verlinkt).
+
+### Kontakt per E-Mail
+
+Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die Daten werden gelöscht, sobald sie dafür nicht mehr benötigt werden.
+
+### Ihre Rechte
+
+Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine erteilte Einwilligung können Sie jederzeit widerrufen (Art. 7 Abs. 3 DSGVO).
+
+Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit.
+
+Stand: Dezember 2026

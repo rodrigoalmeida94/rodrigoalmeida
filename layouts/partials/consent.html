@@ -1,0 +1,105 @@
+{{- /*
+  Cookie consent banner + consent-gated Google Analytics.
+
+  GA (gtag.js) is NOT loaded until the visitor accepts (§ 25 TDDDG / GDPR).
+  The choice is stored in localStorage under "ga-consent" ("granted" | "denied").
+  Any element with [data-consent-open] reopens the banner so the choice can be changed.
+  On `hugo server` the banner works but GA is never loaded.
+*/ -}}
+{{- $gaID := site.Config.Services.GoogleAnalytics.ID -}}
+{{- if $gaID }}
+<div id="consent-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+    <div class="command-line">
+        <span class="prompt-user">➜</span> <span class="prompt-path">~</span>
+        <span class="prompt-command">cat cookies.txt</span>
+    </div>
+    <p class="consent-text">
+        Is it okay to use Google Analytics cookies to count visits?
+        <a href="{{ "/impressum/" | relURL }}#datenschutz">Details</a>
+    </p>
+    <div class="consent-actions">
+        <button type="button" class="btn-terminal" data-consent="granted">[y] accept</button>
+        <button type="button" class="btn-terminal" data-consent="denied">[n] decline</button>
+    </div>
+</div>
+
+<script>
+    (function () {
+        var KEY = 'ga-consent';
+        var GA_ID = '{{ $gaID }}';
+        var LIVE = {{ not hugo.IsServer }};
+        var banner = document.getElementById('consent-banner');
+
+        function getChoice() {
+            try { return localStorage.getItem(KEY); } catch (e) { return null; }
+        }
+        function setChoice(v) {
+            try { localStorage.setItem(KEY, v); } catch (e) { }
+        }
+
+        function loadGA() {
+            if (!LIVE || window.__gaLoaded) return;
+            window.__gaLoaded = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+            document.head.appendChild(s);
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function () { dataLayer.push(arguments); };
+            gtag('js', new Date());
+            gtag('config', GA_ID);
+        }
+
+        // Remove GA cookies (_ga, _ga_<ID>) on this host and its parent domain.
+        function clearGACookies() {
+            var host = location.hostname;
+            var domains = ['', host, '.' + host, '.' + host.split('.').slice(-2).join('.')];
+            document.cookie.split(';').forEach(function (c) {
+                var name = c.split('=')[0].trim();
+                if (name === '_ga' || name.indexOf('_ga_') === 0) {
+                    domains.forEach(function (d) {
+                        document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+                    });
+                }
+            });
+        }
+
+        function show() { banner.hidden = false; }
+        function hide() { banner.hidden = true; }
+
+        function decide(v) {
+            var wasGranted = getChoice() === 'granted';
+            setChoice(v);
+            hide();
+            if (v === 'granted') {
+                loadGA();
+            } else if (wasGranted) {
+                // Withdrawn: delete cookies and reload so gtag.js is gone from the page.
+                clearGACookies();
+                location.reload();
+            }
+        }
+
+        banner.addEventListener('click', function (e) {
+            var btn = e.target.closest('[data-consent]');
+            if (btn) decide(btn.getAttribute('data-consent'));
+        });
+
+        document.addEventListener('click', function (e) {
+            var link = e.target.closest('[data-consent-open]');
+            if (link) { e.preventDefault(); show(); }
+        });
+
+        // Terminal-style shortcuts while the banner is open.
+        document.addEventListener('keydown', function (e) {
+            if (banner.hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+            if (e.key === 'y') { e.stopImmediatePropagation(); decide('granted'); }
+            if (e.key === 'n') { e.stopImmediatePropagation(); decide('denied'); }
+        }, true);
+
+        var choice = getChoice();
+        if (choice === 'granted') loadGA();
+        else if (choice !== 'denied') show();
+    })();
+</script>
+{{- end }}
