@@ -11,6 +11,8 @@ description = "Get in touch with Rodrigo Almeida, a Geo-Information, AI and Clou
         <div class="indent">
             <span class="json-key">"name"</span>: <span class="json-string">"Rodrigo Almeida"</span>,
             <br>
+            <span class="json-key">"pronouns"</span>: <span class="json-string">"he/him"</span>,
+            <br>
             <span class="json-key">"title"</span>: <span class="json-string">"Geo-Information, AI Researcher and Cloud Engineer"</span>,
             <br>
             <span class="json-key">"email"</span>: <span class="json-string"><a href="#" id="email-link" class="email-link-obfuscated" data-user="rodrigo.almeida94" data-domain="outlook.pt">"rodrigo.almeida94[at]outlook.pt"</a></span>,
