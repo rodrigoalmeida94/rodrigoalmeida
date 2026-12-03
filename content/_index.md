@@ -6,19 +6,19 @@ title = "Rodrigo Almeida"
     <span class="prompt-user">➜</span> <span class="prompt-path">~</span> <span class="prompt-command">cat about.md</span>
 </div>
 
-<div class="clearfix mb-5">
-    <div class="avatar-container">
-        <img src="./rodrigo-almeida-geo-ai-cloud-engineer.jpg" class="img-fluid" alt="Rodrigo Almeida Geo-Information, AI and Cloud Engineer">
+<div class="intro mb-3">
+    <div class="avatar-column">
+        <div class="avatar-container">
+            <img src="./rodrigo-almeida-geo-ai-cloud-engineer.jpg" class="img-fluid" alt="Rodrigo Almeida Geo-Information, AI and Cloud Engineer">
+        </div>
+        <a href="./RODRIGO_ALMEIDA_CV.pdf" class="btn-terminal" target="_blank"><i class="fas fa-file-pdf"></i> Download CV</a>
     </div>
+    <div class="intro-text">
     <p>Hi there!</p>
     <p>I’m <strong>Rodrigo Almeida</strong> <small>(he/him)</small>, a <strong>Geo-Information, AI Researcher and Cloud Engineer</strong> focused on one of the biggest challenges and opportunities of our time: using AI to understand, predict and adapt to a changing climate. <i class="fas fa-satellite" style="color: var(--accent-cyan);"></i> <i class="fas fa-cloud-sun" style="color: var(--accent-yellow);"></i> <i class="fas fa-globe-europe" style="color: var(--accent-green);"></i> <i class="fas fa-robot" style="color: var(--accent-purple);"></i></p>
-    <p>I’m driven by the hard problems that matter to everyone. The weather and climate systems shape our economies, food security, infrastructure and daily lives and advancing AI in this space has the potential to build a safer, more resilient world.</p>
-    <p>I love working with people who care deeply about their craft and who share this mission. Satellite imagery, geospatial data and AI give us unprecedented visibility into our planet. When combined responsibly, they can improve forecasting, strengthen climate adaptation and increase global transparency. My goal is to help make this future possible.</p>
-    <p>Below you'll find my publications, professional experience, education and open source work, along with some non-profits I've worked with over the years.</p>
-    <p>If you have any questions, feel free to reach out - I am always happy to chat!</p>
-</div>
-<div class="clearfix mb-5 text-left" style="margin-top: 2rem;">
-    <a href="./RODRIGO_ALMEIDA_CV.pdf" class="btn-terminal" target="_blank"><i class="fas fa-file-pdf"></i> Download CV</a>
+    <p>Currently, I am a PhD candidate at Fraunhofer HHI in Berlin, working on uncertainty quantification for AI weather and climate models. Before that, I built data and cloud systems at Jua, Development Seed, UP42 and Planet.</p>
+    <p>Questions, ideas, or just want to connect? <a href="/contact">Get in touch</a>, I'm always happy to chat.</p>
+    </div>
 </div>
 
 ## Publications
