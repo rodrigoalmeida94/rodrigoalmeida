@@ -11,7 +11,7 @@ title = "Rodrigo Almeida"
         <div class="avatar-container">
             <img src="./rodrigo-almeida-geo-ai-cloud-engineer.jpg" class="img-fluid" alt="Rodrigo Almeida Geo-Information, AI and Cloud Engineer">
         </div>
-        <a href="./RODRIGO_ALMEIDA_CV.pdf" class="btn-terminal" target="_blank"><i class="fas fa-file-pdf"></i> Download CV</a>
+        <a href="./RODRIGO_ALMEIDA_CV.pdf" class="btn-terminal" target="_blank"><i class="fas fa-file-pdf"></i> CV</a>
     </div>
     <div class="intro-text">
     <p>Hi there!</p>
