@@ -9,7 +9,7 @@
                         class="git-dirty">✗</span></span><span class="cursor"></span>
             </div>
             <nav class="navbar navbar-expand-sm flex-column flex-sm-row text-nowrap p-0 mt-2">
-                <div class="navbar-nav d-flex flex-row flex-wrap justify-content-start align-items-center">
+                <div class="navbar-nav d-flex flex-row flex-wrap justify-content-start align-items-center w-100">
                     {{ with .Site.Menus.main }}
                     {{ $navbar_len := len . }}
                     {{ range $i, $nav_item := . }}
@@ -19,19 +19,21 @@
                     </a>
                     {{ end }}
                     {{ end }}
-                    <a class="nav-item nav-link mr-1 ml-1 my-auto px-1 email-link-obfuscated" href="#" title="E-mail"
-                        data-user="rodrigo.almeida94" data-domain="outlook.pt">
-                        <i class="fas fa-envelope" style="color: var(--accent-green);"></i>
-                    </a>
-
-                    <div class="theme-switch-wrapper ml-2 my-auto">
-                        <label class="theme-switch" for="checkbox" title="Toggle Theme">
-                            <input type="checkbox" id="checkbox" aria-label="Light theme" />
-                            <div class="slider">
-                                <i class="fas fa-sun sun-icon"></i>
-                                <i class="fas fa-moon moon-icon"></i>
-                            </div>
-                        </label>
+                    {{- /* Email + theme toggle sit on the right of the menu, as retro controls */}}
+                    <div class="nav-actions ml-auto">
+                        <a class="mail-button email-link-obfuscated" href="#" title="E-mail" aria-label="E-mail"
+                            data-user="rodrigo.almeida94" data-domain="outlook.pt">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <div class="theme-switch-wrapper">
+                            <label class="theme-switch" for="checkbox" title="Toggle Theme">
+                                <input type="checkbox" id="checkbox" aria-label="Light theme" />
+                                <div class="slider">
+                                    <i class="fas fa-sun sun-icon"></i>
+                                    <i class="fas fa-moon moon-icon"></i>
+                                </div>
+                            </label>
+                        </div>
                     </div>
                 </div>
             </nav>

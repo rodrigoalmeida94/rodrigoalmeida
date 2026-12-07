@@ -864,6 +864,46 @@ body {
     margin-left: 12px;
 }
 
+// Header actions: mail button + theme toggle, right-aligned and vertically centred
+.nav-actions {
+    display: flex;
+    align-items: center;
+    align-self: center;
+    gap: 0.6rem;
+    margin-left: auto; // push to the right end of the menu
+}
+
+// Mail button: same box as the theme toggle track (height, colour, border), with an envelope.
+.mail-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 26px;
+    background-color: #222;
+    border: 2px solid var(--timeline-border);
+    transition: all 0.2s;
+    text-decoration: none;
+
+    // Base link styles colour every child (`a *`), so set the icon colour explicitly.
+    & * {
+        color: #f8f8f2; // same white as the toggle's moon icon
+        font-size: 0.8rem;
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: var(--link-color);
+        background-color: #222;
+        text-decoration: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--accent-blue);
+        outline-offset: 2px;
+    }
+}
+
 // Theme Toggle Slider
 // Theme Toggle Slider (Terminal Style)
 .theme-switch-wrapper {
@@ -876,6 +916,7 @@ body {
     height: 26px;
     position: relative;
     width: 60px;
+    margin: 0; // Bootstrap gives <label> a bottom margin, which pushed the toggle off-centre
 }
 
 // Visually hidden but still focusable, so the toggle works from the keyboard.
